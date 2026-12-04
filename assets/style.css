@@ -320,6 +320,26 @@ strong { font-weight: 700; }
 .orals__title { display: block; font-size: 16px; line-height: 1.4; }
 .orals__authors { display: block; font-size: 14px; line-height: 1.4; color: var(--ink-faint); margin-top: 2px; }
 
+/* ---------- Poster session paper lists ---------- */
+.papers { list-style: none; margin: 6px 0 36px; padding: 0; border-top: 1px solid var(--line); }
+.papers li {
+  display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 10px;
+  padding: 9px 2px; border-bottom: 1px solid var(--line);
+}
+.papers__num {
+  font-family: var(--mono); font-size: 14px; color: var(--ink-faint);
+  white-space: nowrap; padding-top: 2px;
+}
+.papers__body { min-width: 0; }
+.papers__title { font-size: 16px; line-height: 1.4; }
+.papers__authors { display: block; font-size: 14px; line-height: 1.4; color: var(--ink-faint); margin-top: 2px; }
+.tag {
+  display: inline-block; margin-left: 6px; padding: 1px 7px;
+  font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+  color: var(--accent); border: 1px solid var(--accent); border-radius: var(--r);
+  vertical-align: 2px;
+}
+
 /* ---------- People (speakers & organizers, clickable) ---------- */
 /* Speakers: one row of five on desktop; narrower screens wrap into centered
    rows (3+2, then 2+2+1). Organizers: fixed grid, 3/2/1 columns.
